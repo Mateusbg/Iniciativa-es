@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Campanhas — Iniciativas ES</title>
+  <meta name="description" content="Lista de campanhas, projetos de doação e iniciativas sociais no Espírito Santo, com contato e link oficial.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,560;9..144,640&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <a class="skip" href="#conteudo">Ir para o conteúdo</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="logo" href="index.html">
+        <span class="logo-mark" aria-hidden="true">ES</span>
+        <span>Iniciativas ES</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+      <nav id="menu" class="menu">
+        <a href="index.html">Início</a>
+        <a href="campanhas.html" aria-current="page">Campanhas</a>
+        <a href="como-ajudar.html">Como ajudar</a>
+        <a href="feedback.html">Feedback</a>
+        <a href="sobre.html">Sobre</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <div class="wrap">
+      <header class="page-hero">
+        <p class="eyebrow">Lista</p>
+        <h1>Campanhas e iniciativas no Espírito Santo</h1>
+        <p class="intro">Fichas curtas, com a fonte ao lado. Use a busca ou os filtros. Se o JavaScript estiver desligado, a lista inteira continua visível.</p>
+      </header>
+
+      <form class="filtros" data-filtros action="campanhas.html" method="get">
+        <label class="campo">
+          <span>Busca</span>
+          <input name="q" type="search" placeholder="Nome, cidade ou palavra">
+        </label>
+        <label class="campo">
+          <span>Tema</span>
+          <select name="cat">
+            <option value="">Todos</option>
+            <option>Saúde</option>
+            <option>Alimentação</option>
+            <option>Emergência</option>
+            <option>Meio ambiente</option>
+            <option>Acolhimento</option>
+          </select>
+        </label>
+        <label class="campo">
+          <span>Cidade</span>
+          <select name="cidade">
+            <option value="">Todas</option>
+            <option>Vitória</option>
+            <option>Serra</option>
+            <option>Cariacica</option>
+            <option>Colatina</option>
+            <option>Linhares</option>
+            <option>São Mateus</option>
+            <option>Anchieta</option>
+            <option>Aracruz</option>
+            <option>Fundão</option>
+          </select>
+        </label>
+      </form>
+      <p class="contagem" data-contagem>6 iniciativas</p>
+
+      <div class="lista">
+        <article class="ficha" id="hemoes-sangue" data-categoria="Saúde" data-cidades="Vitória|Serra|Colatina|Linhares|São Mateus" data-texto="doacao de sangue hemoes hemocentro vitoria serra colatina linhares sao mateus saude gota de vida">
+          <div>
+            <p class="kicker"><span class="tag">Saúde</span><span class="tipo">Contínua</span></p>
+            <h2>Doação de sangue no Hemoes</h2>
+            <p>O Centro de Hemoterapia e Hematologia do Espírito Santo mantém os estoques que abastecem hospitais do estado. A doação é presencial, gratuita e pode ser agendada.</p>
+            <h3>Como participar</h3>
+            <ul>
+              <li>Leve documento oficial original com foto. A CTPS digital não serve como identificação.</li>
+              <li>Esteja alimentado e hidratado. Não é preciso jejum; evite comida gordurosa no dia.</li>
+              <li>Pese mais de 50 kg, tenha entre 16 e 69 anos e esteja em boas condições de saúde. Quem tem 16 ou 17 anos precisa de autorização do responsável.</li>
+              <li>Agende pelo site do Hemoes, na área “Agende sua doação”, pelo aplicativo Gota de Vida, ou compareça a uma unidade.</li>
+            </ul>
+            <p>Em Vitória, a coleta funciona todos os dias, inclusive sábados, domingos e feriados, das 7h às 19h. O cadastro do doador encerra às 18h20. Nas unidades da Serra, Colatina, Linhares e São Mateus o horário é de dia de semana — confira a tabela oficial antes de sair.</p>
+          </div>
+          <aside class="contato">
+            <h3>Canal oficial</h3>
+            <p><strong>Hemoes</strong>, ligado à Secretaria da Saúde.</p>
+            <ul>
+              <li>Vitória: Av. Marechal Campos, 1468, Maruípe</li>
+              <li>(27) 3636-7920 e (27) 3636-7942</li>
+              <li>hemoes@saude.es.gov.br</li>
+            </ul>
+            <a class="btn" href="https://hemoes.es.gov.br/" target="_blank" rel="noopener noreferrer">Abrir hemoes.es.gov.br</a>
+            <p><a href="https://hemoes.es.gov.br/enderecos-dos-hemocentros" target="_blank" rel="noopener noreferrer">Endereços e horários</a></p>
+          </aside>
+        </article>
+
+        <article class="ficha" id="hemoes-medula" data-categoria="Saúde" data-cidades="Vitória|Serra|Colatina|Linhares|São Mateus" data-texto="medula ossea redome hemoes cadastro doador saude inca">
+          <div>
+            <p class="kicker"><span class="tag">Saúde</span><span class="tipo">Contínua</span></p>
+            <h2>Cadastro de medula óssea</h2>
+            <p>O REDOME é o registro nacional de doadores de medula, mantido pelo INCA. No Espírito Santo, o caminho começa no Hemoes: o hemocentro orienta o cadastro e a coleta da amostra.</p>
+            <h3>Como participar</h3>
+            <ul>
+              <li>Leia os critérios de idade e saúde no site do REDOME antes de se deslocar.</li>
+              <li>Procure uma unidade do Hemoes e pergunte pelo cadastro de medula óssea.</li>
+              <li>Mantenha seu endereço e telefone atualizados depois do cadastro. Um doador compatível pode ser chamado anos mais tarde.</li>
+            </ul>
+            <p>Este site não lista regras médicas completas. Quem define se a pessoa pode se cadastrar é o serviço oficial, no dia da triagem.</p>
+          </div>
+          <aside class="contato">
+            <h3>Canais oficiais</h3>
+            <p><strong>REDOME</strong> e <strong>Hemoes</strong></p>
+            <ul>
+              <li>Cadastro presencial nos hemocentros do ES</li>
+              <li>Critérios nacionais no site do INCA</li>
+            </ul>
+            <a class="btn" href="https://redome.inca.gov.br/" target="_blank" rel="noopener noreferrer">Abrir o REDOME</a>
+            <p><a href="https://hemoes.es.gov.br/" target="_blank" rel="noopener noreferrer">Site do Hemoes</a></p>
+          </aside>
+        </article>
+
+        <article class="ficha" id="mesa-brasil" data-categoria="Alimentação" data-cidades="*|Cariacica" data-texto="alimentos fome cesta mesa brasil sesc ceasa cariacica doacao comida desperdicio">
+          <div>
+            <p class="kicker"><span class="tag">Alimentação</span><span class="tipo">Contínua</span></p>
+            <h2>Sesc Mesa Brasil</h2>
+            <p>Programa de segurança alimentar do Sesc no Espírito Santo. Recolhe, sem custo para quem doa, excedentes e alimentos ainda bons para consumo e destina a entidades sociais cadastradas. Há unidades em Cariacica, incluindo uma dentro da Ceasa-ES.</p>
+            <h3>Como participar</h3>
+            <ul>
+              <li>Empresas, produtores, comércio e pessoas físicas podem oferecer doações pontuais ou recorrentes.</li>
+              <li>O programa combina local, dia e horário da coleta com o doador.</li>
+              <li>Entidades que atendem famílias podem pedir cadastro. Há visita e critérios de elegibilidade.</li>
+              <li>O Mesa Brasil também apoia logística em emergências, como enchentes, quando há mobilização oficial.</li>
+            </ul>
+            <p>O próprio Sesc avisa: o programa não cobra frete, taxa ou qualquer valor para entregar alimentos. Se alguém pedir dinheiro em nome do Mesa Brasil, não pague e avise o Sesc.</p>
+          </div>
+          <aside class="contato">
+            <h3>Canal oficial</h3>
+            <p><strong>Sesc Espírito Santo</strong></p>
+            <ul>
+              <li>Rua São Jorge, 100, Vila Capixaba, Cariacica</li>
+              <li>(27) 3246-3400</li>
+              <li>(27) 99811-3863 e (27) 99883-8398</li>
+              <li>mesabrasil@es.sesc.com.br</li>
+            </ul>
+            <a class="btn" href="https://sesc-es.com.br/assistencia/mesa-brasil/" target="_blank" rel="noopener noreferrer">Abrir a página do programa</a>
+          </aside>
+        </article>
+
+        <article class="ficha" id="defesa-civil" data-categoria="Emergência" data-cidades="*" data-texto="defesa civil enchente chuva emergencia cepdec doacao desastre 199">
+          <div>
+            <p class="kicker"><span class="tag">Emergência</span><span class="tipo">Serviço público</span></p>
+            <h2>Defesa Civil do Espírito Santo</h2>
+            <p>A Coordenadoria Estadual de Proteção e Defesa Civil (CEPDEC) articula a proteção no estado, junto com as defesas civis municipais. Em calamidade, é esse anúncio oficial que diz se há ponto de coleta, o que falta e para onde levar.</p>
+            <h3>Como participar</h3>
+            <ul>
+              <li>Em risco imediato, ligue 199 (Defesa Civil) ou 193 (Bombeiros).</li>
+              <li>Acompanhe a prefeitura do município atingido e o site da CEPDEC antes de separar donativos.</li>
+              <li>Entregue itens só em pontos de coleta anunciados pela prefeitura ou pela Defesa Civil.</li>
+              <li>Desconfie de chave PIX que circula apenas em corrente, sem página da instituição responsável.</li>
+            </ul>
+            <p>Campanhas de agasalho, água e colchão mudam a cada evento. Por isso esta ficha não publica uma conta bancária: o pedido válido é o que a cidade publicar naquele momento.</p>
+          </div>
+          <aside class="contato">
+            <h3>Canal oficial</h3>
+            <p><strong>CEPDEC</strong>, da Secretaria da Segurança Pública e Defesa Social.</p>
+            <ul>
+              <li>Emergência: 199</li>
+              <li>Bombeiros: 193</li>
+              <li>Defesas civis municipais (COMPDEC)</li>
+            </ul>
+            <a class="btn" href="https://defesacivil.es.gov.br/" target="_blank" rel="noopener noreferrer">Abrir o site da CEPDEC</a>
+          </aside>
+        </article>
+
+        <article class="ficha" id="ultimos-refugios" data-categoria="Meio ambiente" data-cidades="Vitória|Anchieta|Aracruz|Linhares|Fundão" data-texto="meio ambiente manguezal ultimos refugios ong conservacao vitoria anchieta aracruz linhares fundao voluntariado">
+          <div>
+            <p class="kicker"><span class="tag">Meio ambiente</span><span class="tipo">Projetos</span></p>
+            <h2>Instituto Últimos Refúgios</h2>
+            <p>Organização da sociedade civil sediada em Vitória. Desenvolve projetos ambientais, sociais e culturais, entre eles trabalho com manguezais capixabas e ações educativas com estudantes.</p>
+            <h3>Como participar</h3>
+            <ul>
+              <li>No site há as seções Projetos, Participe e Contato.</li>
+              <li>Dúvidas e ofertas de apoio entram pelo formulário de contato.</li>
+              <li>Doações e parcerias são tratadas pelo próprio instituto, que explica na página oficial como contribuir.</li>
+              <li>Quem não pode ir a campo pode acompanhar a newsletter e divulgar as campanhas do instituto.</li>
+            </ul>
+            <p>Os municípios citados nas ações públicas recentes incluem Vitória, Anchieta, Aracruz, Linhares e Fundão. O roteiro de cada projeto sai no site deles, não aqui.</p>
+          </div>
+          <aside class="contato">
+            <h3>Canal oficial</h3>
+            <p><strong>Instituto Últimos Refúgios</strong></p>
+            <ul>
+              <li>Organização sem fins lucrativos</li>
+              <li>Base no Espírito Santo</li>
+              <li>Contato pelo formulário do site</li>
+            </ul>
+            <a class="btn" href="https://www.ultimosrefugios.org.br/" target="_blank" rel="noopener noreferrer">Abrir o site do instituto</a>
+            <p><a href="https://www.ultimosrefugios.org.br/contato" target="_blank" rel="noopener noreferrer">Página de contato</a></p>
+          </aside>
+        </article>
+
+        <article class="ficha" id="cras" data-categoria="Acolhimento" data-cidades="Vitória|Serra|Cariacica" data-texto="cras assistencia social acolhimento prefeitura vitoria serra cariacica cadastro unico suas familia">
+          <div>
+            <p class="kicker"><span class="tag">Acolhimento</span><span class="tipo">Serviço público</span></p>
+            <h2>CRAS, a porta da assistência social</h2>
+            <p>O Centro de Referência de Assistência Social é o serviço de cada município para famílias que precisam de proteção social. Também é um lugar confiável para perguntar se há campanha local de alimentos, agasalho ou material escolar.</p>
+            <h3>Como participar</h3>
+            <ul>
+              <li>Para buscar atendimento, procure o CRAS do seu bairro no site da prefeitura. Leve documento com foto e comprovante de endereço.</li>
+              <li>Para doar, pergunte na secretaria de assistência social se existe campanha aberta e qual é o ponto de entrega.</li>
+              <li>Não entregue donativos a alguém que diz representar o CRAS sem crachá, ofício ou página da prefeitura.</li>
+            </ul>
+            <p>Abaixo estão três prefeituras da Grande Vitória. Em outras cidades, busque “CRAS” no site da prefeitura local.</p>
+          </div>
+          <aside class="contato">
+            <h3>Onde começar</h3>
+            <p><strong>Prefeituras</strong></p>
+            <ul>
+              <li><a href="https://www.vitoria.es.gov.br/" target="_blank" rel="noopener noreferrer">Prefeitura de Vitória</a></li>
+              <li><a href="https://www.serra.es.gov.br/" target="_blank" rel="noopener noreferrer">Prefeitura da Serra</a></li>
+              <li><a href="https://www.cariacica.es.gov.br/" target="_blank" rel="noopener noreferrer">Prefeitura de Cariacica</a></li>
+            </ul>
+            <a class="btn btn-line" href="como-ajudar.html">Ver cuidados ao doar</a>
+          </aside>
+        </article>
+      </div>
+
+      <p class="vazio" data-vazio hidden>Nenhuma iniciativa combina com esses filtros. Limpe a busca ou escolha “Todos”.</p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>Endereços e telefones conferidos nos sites oficiais. Eles podem mudar — confirme antes de ir.</p>
+      <p><a href="como-ajudar.html">Como ajudar</a> · <span data-ano>2026</span></p>
+    </div>
+  </footer>
+  <script src="js/site.js"></script>
+</body>
+</html>

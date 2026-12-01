@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Iniciativas ES — campanhas e doações no Espírito Santo</title>
+  <meta name="description" content="Site simples para encontrar campanhas, projetos de doação e iniciativas sociais no Espírito Santo, com link para o canal oficial de cada uma.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,560;9..144,640&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <a class="skip" href="#conteudo">Ir para o conteúdo</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="logo" href="index.html">
+        <span class="logo-mark" aria-hidden="true">ES</span>
+        <span>Iniciativas ES</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+      <nav id="menu" class="menu">
+        <a href="index.html" aria-current="page">Início</a>
+        <a href="campanhas.html">Campanhas</a>
+        <a href="como-ajudar.html">Como ajudar</a>
+        <a href="feedback.html">Feedback</a>
+        <a href="sobre.html">Sobre</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <div class="wrap">
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Espírito Santo</p>
+          <h1>Campanhas e iniciativas sociais, sem caçar link em grupo de mensagem.</h1>
+          <p class="lead">Um guia direto para doações, projetos e ações que já acontecem no estado. Cada ficha diz quem organiza, onde é e como chegar ao canal oficial.</p>
+          <form class="search" action="campanhas.html" method="get">
+            <label for="q">Buscar iniciativa</label>
+            <input id="q" name="q" type="search" placeholder="Ex.: sangue, alimentos, Vitória">
+            <button class="btn" type="submit">Buscar</button>
+          </form>
+        </div>
+        <aside class="hero-panel">
+          <p>O que você encontra aqui</p>
+          <ul>
+            <li>Quem organiza a ação</li>
+            <li>Cidade, contato e como participar</li>
+            <li>Link para conferir na fonte oficial</li>
+          </ul>
+          <a href="campanhas.html">Ver todas as campanhas</a>
+        </aside>
+      </section>
+
+      <section class="section">
+        <div class="section-head">
+          <div>
+            <h2>Em destaque</h2>
+            <p>Três portas de entrada que estão abertas o ano inteiro.</p>
+          </div>
+          <a href="campanhas.html">Lista completa</a>
+        </div>
+        <div class="cards">
+          <article class="card">
+            <p class="kicker"><span class="tag">Saúde</span><span class="tipo">Contínua</span></p>
+            <h3><a href="campanhas.html#hemoes-sangue">Doação de sangue no Hemoes</a></h3>
+            <p>Os hemocentros do estado recebem doadores todos os dias úteis — e, em Vitória, também nos fins de semana.</p>
+            <p><a href="campanhas.html#hemoes-sangue">Ver como participar</a></p>
+          </article>
+          <article class="card">
+            <p class="kicker"><span class="tag">Alimentação</span><span class="tipo">Contínua</span></p>
+            <h3><a href="campanhas.html#mesa-brasil">Sesc Mesa Brasil</a></h3>
+            <p>Programa que recolhe alimentos ainda próprios para consumo e entrega a entidades sociais cadastradas.</p>
+            <p><a href="campanhas.html#mesa-brasil">Ver como participar</a></p>
+          </article>
+          <article class="card">
+            <p class="kicker"><span class="tag">Emergência</span><span class="tipo">Serviço público</span></p>
+            <h3><a href="campanhas.html#defesa-civil">Defesa Civil do ES</a></h3>
+            <p>Em chuva forte ou enchente, o caminho seguro é o aviso oficial da prefeitura e da CEPDEC.</p>
+            <p><a href="campanhas.html#defesa-civil">Ver como participar</a></p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-head">
+          <div>
+            <h2>Por tema</h2>
+            <p>Escolha o tipo de ajuda que você pode oferecer agora.</p>
+          </div>
+        </div>
+        <div class="cats">
+          <a class="cat" href="campanhas.html?cat=Saúde"><strong>Saúde</strong><span>Sangue e medula</span></a>
+          <a class="cat" href="campanhas.html?cat=Alimentação"><strong>Alimentação</strong><span>Alimentos e cestas</span></a>
+          <a class="cat" href="campanhas.html?cat=Emergência"><strong>Emergência</strong><span>Chuva e enchente</span></a>
+          <a class="cat" href="campanhas.html?cat=Meio%20ambiente"><strong>Meio ambiente</strong><span>Projetos locais</span></a>
+          <a class="cat" href="campanhas.html?cat=Acolhimento"><strong>Acolhimento</strong><span>CRAS e assistência</span></a>
+        </div>
+      </section>
+
+      <section class="section">
+        <h2>Como usar</h2>
+        <div class="passos">
+          <article class="passo">
+            <b>1</b>
+            <h3>Escolha uma iniciativa</h3>
+            <p>Busque por cidade, tema ou palavra. A lista cabe em uma tela e não pede cadastro.</p>
+          </article>
+          <article class="passo">
+            <b>2</b>
+            <h3>Leia a ficha</h3>
+            <p>Ela resume quem recebe, o que levar e o que essa organização não faz.</p>
+          </article>
+          <article class="passo">
+            <b>3</b>
+            <h3>Confirme no canal oficial</h3>
+            <p>Horário e necessidade mudam. O botão da ficha abre o site de quem organiza.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section projeto">
+        <div>
+          <p class="eyebrow">Projeto de graduação</p>
+          <h2>Feito para a comunidade, como prática de curso.</h2>
+          <p>O site aplica o que se aprende na graduação — organizar informação, escrever com clareza e publicar uma página acessível — a uma necessidade real: aproximar as pessoas das ações sociais do Espírito Santo.</p>
+        </div>
+        <p><a class="btn btn-sea" href="sobre.html">Ler sobre o projeto</a></p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>Iniciativas ES não arrecada doações. Confirme endereço, horário e pedidos no site de cada organização.</p>
+      <p><a href="sobre.html">Sobre</a> · <span data-ano>2026</span></p>
+    </div>
+  </footer>
+  <script src="js/site.js"></script>
+</body>
+</html>

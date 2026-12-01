@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sobre — Iniciativas ES</title>
+  <meta name="description" content="Por que o Iniciativas ES existe: um site de graduação para aproximar a comunidade das ações sociais do Espírito Santo.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,560;9..144,640&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <a class="skip" href="#conteudo">Ir para o conteúdo</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="logo" href="index.html">
+        <span class="logo-mark" aria-hidden="true">ES</span>
+        <span>Iniciativas ES</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+      <nav id="menu" class="menu">
+        <a href="index.html">Início</a>
+        <a href="campanhas.html">Campanhas</a>
+        <a href="como-ajudar.html">Como ajudar</a>
+        <a href="feedback.html">Feedback</a>
+        <a href="sobre.html" aria-current="page">Sobre</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <div class="wrap">
+      <header class="page-hero">
+        <p class="eyebrow">Sobre o projeto</p>
+        <h1>Um site simples para a comunidade capixaba participar.</h1>
+        <p class="intro">O objetivo é listar, de forma clara, campanhas, projetos de doação e iniciativas sociais que acontecem no Espírito Santo — e mostrar o caminho até quem organiza cada uma.</p>
+      </header>
+
+      <section class="section grade-ajuda">
+        <article class="bloco">
+          <h2>Da sala de aula para a cidade</h2>
+          <p>A atividade usa o desenvolvimento do site como forma de aplicar conhecimentos da graduação a uma necessidade concreta. Organizar a informação, escrever para qualquer pessoa entender e publicar uma página que funciona no celular são exercícios técnicos. O assunto — cidadania e solidariedade — é o motivo de fazê-los.</p>
+          <p>Assim o projeto liga teoria e prática: o que se estuda nas disciplinas vira uma ferramenta que a comunidade pode abrir e usar. Também é um exercício de protagonismo estudantil, porque a turma propõe a solução em vez de só descrever o problema.</p>
+        </article>
+        <article class="bloco">
+          <h2>O que o site faz</h2>
+          <ul>
+            <li>Reúne iniciativas públicas e de organizações com página própria.</li>
+            <li>Separa tema, cidade, forma de participar e contato.</li>
+            <li>Manda a pessoa para o site oficial antes de doar tempo, itens ou dinheiro.</li>
+            <li>Funciona como páginas estáticas: HTML, CSS e um pouco de JavaScript para busca e menu.</li>
+          </ul>
+        </article>
+      </section>
+
+      <section class="section">
+        <h2>O que ficou de fora de propósito</h2>
+        <div class="passos">
+          <article class="passo">
+            <h3>Sem pagamento</h3>
+            <p>Não há PIX, boleto ou cadastro. Arrecadar aqui criaria uma responsabilidade que este projeto não pode assumir.</p>
+          </article>
+          <article class="passo">
+            <h3>Sem campanha inventada</h3>
+            <p>As fichas usam instituições com site verificável: Hemoes, REDOME, Sesc Mesa Brasil, CEPDEC, Últimos Refúgios e as prefeituras.</p>
+          </article>
+          <article class="passo">
+            <h3>Sem número mágico</h3>
+            <p>Metas de arrecadação e “urgências” mudam toda semana. A ficha explica a ação permanente e aponta onde ver o pedido do dia.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section bloco">
+        <h2>Como incluir outra iniciativa</h2>
+        <p>Abra <code>campanhas.html</code> e copie um bloco <code>article.ficha</code>. Preencha tema, cidades e um texto de busca em <code>data-texto</code>. Coloque só contato que você conferiu no site da organização. Se a ação também merecer destaque na entrada, acrescente um cartão em <code>index.html</code>.</p>
+        <p>Para ver no navegador, abra <code>index.html</code>. A busca e os filtros estão em <code>js/site.js</code>; o visual, em <code>css/estilos.css</code>.</p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>Projeto acadêmico de apoio à comunidade. Não substitui os canais oficiais.</p>
+      <p><a href="index.html">Início</a> · <span data-ano>2026</span></p>
+    </div>
+  </footer>
+  <script src="js/site.js"></script>
+</body>
+</html>

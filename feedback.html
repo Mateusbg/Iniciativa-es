@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Feedback — Iniciativas ES</title>
+  <meta name="description" content="Conte como foi sua experiência usando o Iniciativas ES e veja relatos registrados neste navegador.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,560&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <a class="skip" href="#conteudo">Ir para o conteúdo</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="logo" href="index.html">
+        <span class="logo-mark" aria-hidden="true">ES</span>
+        <span>Iniciativas ES</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+      <nav id="menu" class="menu">
+        <a href="index.html">Início</a>
+        <a href="campanhas.html">Campanhas</a>
+        <a href="como-ajudar.html">Como ajudar</a>
+        <a href="feedback.html" aria-current="page">Feedback</a>
+        <a href="sobre.html">Sobre</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <div class="wrap">
+      <header class="page-hero">
+        <p class="eyebrow">Sua experiência</p>
+        <h1>O que podemos melhorar no site?</h1>
+        <p class="intro">Conte se encontrou uma iniciativa, se alguma informação ficou confusa ou se faltou um canal oficial. Os relatos ficam registrados somente neste navegador.</p>
+      </header>
+
+      <section class="section" aria-labelledby="titulo-feedback">
+        <h2 id="titulo-feedback">Registrar feedback</h2>
+        <form class="form-feedback" data-feedback>
+          <label class="campo" for="nome">
+            <span>Nome</span>
+            <input id="nome" name="nome" type="text" autocomplete="name" maxlength="80" required>
+          </label>
+          <label class="campo" for="endereco">
+            <span>Cidade ou endereço de contato</span>
+            <input id="endereco" name="endereco" type="text" autocomplete="address-level2" maxlength="160" required>
+          </label>
+          <label class="campo" for="relato">
+            <span>Como foi a experiência?</span>
+            <textarea id="relato" name="relato" maxlength="800" required></textarea>
+          </label>
+          <button class="btn" type="submit">Enviar feedback</button>
+          <p class="form-status" data-status-feedback role="status" aria-live="polite"></p>
+        </form>
+      </section>
+
+      <section class="section" aria-labelledby="titulo-relatos">
+        <div class="section-head">
+          <div>
+            <h2 id="titulo-relatos">Relatos registrados</h2>
+            <p class="contagem" data-contagem-feedback>Nenhum relato ainda</p>
+          </div>
+        </div>
+        <p class="vazio" data-vazio-feedback>Quando alguém enviar feedback neste navegador, o relato aparecerá aqui.</p>
+        <div class="lista" data-lista-feedback></div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>Os dados deste formulário não são enviados para nenhum servidor.</p>
+      <p><a href="index.html">Início</a> · <span data-ano>2026</span></p>
+    </div>
+  </footer>
+  <script src="js/site.js"></script>
+</body>
+</html>
